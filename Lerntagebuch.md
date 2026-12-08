@@ -2,7 +2,7 @@
 
 ## Coaching 1: 26.11.2026
 
-### 1. Plannung:
+### 1. Plannung
 
 Vor dem ersten Coaching hatte ich mir bereits Gedanken zu meinem Algorithmus gemacht. Ich hatte mich für eines entschieden. Am Tag des Coachings hatten meine Mitschüler ganz verschiedene Ideen, dadurch wurde ich inspiriert, aber auch in Verlegenheit gesetzt, ob mein Algorithmus richtig ist für mich.
 
@@ -21,7 +21,7 @@ Entschluss: Ist aber Bin packing wirklich passend für mich? Ich werde mir weite
 
 ## Coaching 2: 03.12.2026
 
-### 1. Plannung:
+### 1. Plannung
 
 Bevor dem zweiten Coaching habe ich mich festgelegt für ein Algorithmus, das zu mir auch sehr gut passt. Mein Algorithmus heißt "Aufgabenverteilungsproblem". Der Algorithmus ist dafür da um Aufgaben "optimal" Menschen nach ihren Kapazitäten und Fähigkeiten zu verteilen, also eine Route zu finden, wo Menschen genau die Aufgaben erhalten, die sie auch ohne Probleme am schnellsten, im vergleich zu anderen, meistern können und ihre Kapazitäten nicht überschreitet werden. Kurzgefasst werden berücksichtigt: 1. Die Fähigkeiten der einzelnen Personen. 2. Die Anforderungen der jeweiligen Aufgaben 3. Die verfügbare Kapazität jeder Person. Ich habe auch den Herrn Auer nach meinem Algorithmus gefragt. Es ist sehr passend für C und Einsteiger freundlich, aber mit dem Wort "Optimal" sollte man flexibler umgehen. Am 03.12 hatten wir unser nächstes Coaching. 
 
@@ -39,7 +39,7 @@ Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passe
 
 ## Coaching 3: 10.12.2026
 
-### 1. Plannung:
+### 1. Plannung
 
 
 ### 2. Herausforderungen
@@ -47,6 +47,11 @@ Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passe
 
 
 ### 3. Lösungsansätze
+
+
+### 4. Ergebnisse
+
+
 
 
 
