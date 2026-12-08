@@ -37,20 +37,20 @@ Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passe
 
 
 
+## Coaching 3: 10.12.2026
+
+### 1. Plannung:
 
 
-## Tag 1: 26.11.26
+### 2. Herausforderungen
 
-### Aufgabe: Algorithmus Idee wird noch gefunden
 
-## Tag 2: 26.11.26 
 
-### Wir hatten unser erstes Seminar. Es gab viele Ideen, ich wurde inspiriert.
+### 3. Lösungsansätze
 
-## Tag 3: 30.11.26
 
-### Mein Algorithmus lautet: 
-Zuordnungsprobleme: Optimale Zuweisung von Aufgaben zu Mitarbeitern entsprechend ihren Fähigkeiten und Kapazitäten.
 
-## Tag 4: 31.11.26
-Ich habe den Herrn Auer nach meinem Algorithmus gefragt. Es ist sehr passend für C und Einsteiger freundlich, aber mit dem Wort "Optimal" sollte man flexibler umgehen.
+
+### 4. Ergebnisse
+
+
