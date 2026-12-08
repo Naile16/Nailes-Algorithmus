@@ -49,12 +49,6 @@ Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passe
 ### 3. Lösungsansätze
 
 
-### 4. Ergebnisse
-
-
-
-
-
 
 ### 4. Ergebnisse
 
