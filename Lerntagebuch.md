@@ -33,7 +33,7 @@ Die zweite Aufgabe lautet, dass wir Bedingungen für unseren Algorithmus definie
 Ich würde mir die ersten Issues so vorstellen: 1. Welche Personen stehen zur Verfügung? 2. Welche Fähigkeiten besitzt jede Person? 3. Wie viele Aufgaben kann jede Person maximal übernehmen? 4. Welche Aufgaben müssen erledigt werden? 5. Welche Fähigkeiten werden für die jeweilige Aufgabe benötigt? 6. Wie viele Personen werden für eine Aufgabe benötigt?
 
 ### 4. Ergebnisse
-Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passend sind.
+Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passend sind. Visuell darstellbar nichzt nötig, wenn dann paar sätze.
 
 
 
