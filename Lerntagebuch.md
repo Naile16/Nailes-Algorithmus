@@ -51,5 +51,4 @@ Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passe
 
 
 ### 4. Ergebnisse
-
-
+Die ersten Backlogs passen.
