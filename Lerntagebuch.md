@@ -4,7 +4,7 @@
 
 ### 1. Planung
 
-Vor dem ersten Coaching hatte ich mir bereits Gedanken zu meinem Algorithmus gemacht. Ich hatte mich für eines entschieden. Am Tag des Coachings hatten meine Mitschüler ganz verschiedene Ideen, dadurch wurde ich inspiriert, aber auch in Verlegenheit gesetzt, ob mein Algorithmus richtig ist für mich.
+Vor dem ersten Coaching hatte ich mir bereits Gedanken zu meinem Algorithmus gemacht. Ich hatte mich für eines entschieden. Am Tag des Coachings hatten meine Mitschüler ganz verschiedene Ideen, dadurch wurde ich erneut inspiriert, aber auch in Verlegenheit gesetzt, ob mein Algorithmus richtig ist für mich.
 
 ### 2. Herausforderungen
 
@@ -33,16 +33,18 @@ Die zweite Aufgabe lautet, dass wir Bedingungen für unseren Algorithmus definie
 Ich würde mir die ersten Issues so vorstellen: 1. Welche Personen stehen zur Verfügung? 2. Welche Fähigkeiten besitzt jede Person? 3. Wie viele Aufgaben kann jede Person maximal übernehmen? 4. Welche Aufgaben müssen erledigt werden? 5. Welche Fähigkeiten werden für die jeweilige Aufgabe benötigt? 6. Wie viele Personen werden für eine Aufgabe benötigt?
 
 ### 4. Ergebnisse
-Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passend sind. Visuell darstellbar nichzt nötig, wenn dann paar sätze.
+Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passend sind. Visuell darstellbar nicht nötig, wenn dann paar sätze.
 
 
 
 ## Coaching 3: 10.12.2026
 
 ### 1. Planung
+Ich habe für dieses Coaching meine neuen Product Backlogs vorbereitet. Sie lauten: 1. Erste Personen definieren die zur Verfügung stehen. 2. Welche Fähigkeiten besitzt jede Person? 3. Wie viele Aufgaben kann jede Person maximal übernehmen? 4. Die Aufgaben definieren. 5. Welche Fähigkeiten werden für die jeweilige Aufgabe benötigt? 6. Wie viele Personen werden für eine Aufgabe benötigt?
 
 
 ### 2. Herausforderungen
+Wie könnte dieses Projekt visuell aussehen? Wie lange könnte der Code gehen? 
 
 
 
@@ -51,4 +53,4 @@ Die ersten Issues stehen. Beim nächsten Coaching werde ich fragen, ob sie passe
 
 
 ### 4. Ergebnisse
-Die ersten Backlogs passen.
+Ich habe den Herrn Auer gefragt ob diese Backlogs passend sind, er hat mir zugestimmt. Dazu habe ich ihn gefragt, wie lange ein Code gehen könnte, die Antwort: 100 Zeilen um den Dreh. Das dritte was ich ihn gefragt habe, war wie ich es am besten visuell darstellen könnte, seine Antwort: Visuell darstellbar nicht nötig, wenn dann ein paar Sätze.
