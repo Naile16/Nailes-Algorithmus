@@ -44,13 +44,13 @@ Ich habe für dieses Coaching meine neuen Product Backlogs vorbereitet. Sie laut
 
 
 ### 2. Herausforderungen
-Wie könnte dieses Projekt visuell aussehen? Wie lange könnte der Code gehen? 
+Wie könnte dieses Projekt visuell aussehen? Wie lange könnte der Code gehen? Wie war es letztes Jahr?
 
 
 
 ### 3. Lösungsansätze
-
+Ich werde den Herrn Auer fragen im Coaching.
 
 
 ### 4. Ergebnisse
-Ich habe den Herrn Auer gefragt ob diese Backlogs passend sind, er hat mir zugestimmt. Dazu habe ich ihn gefragt, wie lange ein Code gehen könnte, die Antwort: 100 Zeilen um den Dreh. Das dritte was ich ihn gefragt habe, war wie ich es am besten visuell darstellen könnte, seine Antwort: Visuell darstellbar nicht nötig, wenn dann ein paar Sätze.
+Ich habe den Herrn Auer gefragt ob diese Backlogs passend sind, er hat mir zugestimmt. Dazu habe ich ihn gefragt, wie lange ein Code gehen könnte, die Antwort: 100 Zeilen um den Dreh. Das dritte was ich ihn gefragt habe, war wie ich es am besten visuell darstellen könnte, seine Antwort: Visuell darstellbar nicht nötig, wenn dann ein paar Sätze. Zu der letzten Frage: Wir sind die ersten.
