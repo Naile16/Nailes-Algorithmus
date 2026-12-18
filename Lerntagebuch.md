@@ -44,13 +44,51 @@ Ich habe für dieses Coaching meine neuen Product Backlogs vorbereitet. Sie laut
 
 
 ### 2. Herausforderungen
-Wie könnte dieses Projekt visuell aussehen? Wie lange könnte der Code gehen? Wie war es letztes Jahr?
+Wie könnte dieses Projekt visuell aussehen? Wie lange könnte der Code gehen? Da es viele Anfänger gibt, werden Anfänger sehr viele Schwierigkeiten haben? Wo muss der Code stehen? Wie war es letztes Jahr?
 
 
 
 ### 3. Lösungsansätze
-Ich werde den Herrn Auer fragen im Coaching.
+Ich werde den Herrn Auer im Coaching fragen.
 
 
 ### 4. Ergebnisse
-Ich habe den Herrn Auer gefragt ob diese Backlogs passend sind, er hat mir zugestimmt. Dazu habe ich ihn gefragt, wie lange ein Code gehen könnte, die Antwort: 100 Zeilen um den Dreh. Das dritte was ich ihn gefragt habe, war wie ich es am besten visuell darstellen könnte, seine Antwort: Visuell darstellbar nicht nötig, wenn dann ein paar Sätze. Zu der letzten Frage: Wir sind die ersten.
+Ich habe den Herrn Auer gefragt ob diese Backlogs passend sind, er hat mir zugestimmt. Dazu habe ich ihn gefragt, wie lange ein Code gehen könnte, die Antwort: 100 Zeilen um den Dreh. Das dritte was ich ihn gefragt habe, war wie ich es am besten visuell darstellen könnte, seine Antwort: Visuell darstellbar nicht nötig, wenn dann ein paar Sätze. Wenn man sich hinsetzt und auch aktiv programmiert, wird man keine Schwierigkeiten haben. In GitHub muss der Code stehen, geht aber auch lokal auf Visual Studio Code. Zu der letzten Frage: Wir sind die ersten.
+
+## Coaching 4: 17.12.2026
+
+### 1. Planung
+Da ich am selben Tag eine Klausur hatte, konnte ich nicht viel vorbereiten, aber neue Fragen sind erschienen die ich beantwortet kriegen wollte. 
+
+
+### 2. Herausforderungen
+Ich hatte ein paar fragen zu der visuellen Darstellung von meinem Algorithmus. Dazu, in welche Richtung der Code gehen könnte, da ich viel mit Text arbeiten muss (Personen Namen, Aufgaben, Fähigkeiten usw.). 
+
+
+
+### 3. Lösungsansätze
+Der Herr Ritschel, meinte zu mir, dass ich auf einem Blatt Papier alle Aufgaben, alle Personen, alle Fähigkeiten und Kapazitäten notieren soll, bevor ich anfange mit dem Codieren, das Datum wäre auch ein guter Zusatz beim codieren.
+Bei den Aufgaben und bei den Personen soll ich ein Array verwenden und die Fähigkeiten den Personen zustellen.
+
+
+### 4. Ergebnisse
+Ich habe erstmal einen Codespace in GitHub mir angelegt, werde als erstes nötige davor abarbeiten und dann anfangen zu Programmieren. Ich habe auch angefangen mir die ersten Namen aufzuschreiben und mir Gedanken über mögliche Aufgaben zu machen.
+
+## Coaching 5: 18.12.2026
+
+### 1. Planung
+In diesem Coaching habe ich vor die Aufgaben endgültig aufzuschreiben, die Kapazitäten zu notieren, 
+
+
+### 2. Herausforderungen
+
+
+
+
+### 3. Lösungsansätze
+
+
+
+### 4. Ergebnisse
+
+
